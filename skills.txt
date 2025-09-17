@@ -1,0 +1,49 @@
+python
+java
+c++
+c#
+javascript
+react
+angular
+nodejs
+django
+flask
+sql
+mysql
+postgresql
+mongodb
+aws
+azure
+gcp
+docker
+kubernetes
+git
+html
+css
+typescript
+machine learning
+deep learning
+data analysis
+pandas
+numpy
+tensorflow
+pytorch
+rest api
+graphql
+communication
+project management
+agile
+scrum
+sales
+marketing
+customer service
+ux
+ui
+product management
+finance
+accounting
+hr
+recruitment
+excel
+power bi
+tableau
